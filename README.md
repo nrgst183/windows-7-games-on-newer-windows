@@ -1,77 +1,42 @@
-# Windows 7 Games: high refresh rate and display scaling
+# Windows 7 Games on newer Windows
 
-A small patcher that makes the games from Windows 7 smooth on 120/144/240 Hz displays, opens them at
-a sensible size on high-DPI screens, and lets them run on Windows 10 and 11.
+Patches the Windows 7 games to run on Windows 10 and 11, at your display's refresh rate instead of 30 fps,
+in a window sized for high-DPI screens.
 
-**No game files are included.** The games belong to Microsoft. You need your own copy of 64-bit
-Windows 7; the patcher changes a copy of your files and never touches the originals.
-
-| Game | Before | After |
-|---|---|---|
-| Solitaire, FreeCell, Spider Solitaire, Hearts, Minesweeper, Mahjong Titans | 30 fps | Your display's refresh rate |
-| Chess Titans | No limit (thousands of fps, tearing) | Your display's refresh rate, with vsync |
-| Purble Place | 30 fps | Animations at the refresh rate; the game itself keeps its original speed |
+Works with Solitaire, FreeCell, Spider Solitaire, Hearts, Minesweeper, Mahjong Titans, Chess Titans and
+Purble Place. **No game files are included.** You need your own 64-bit Windows 7 copies.
 
 ## How to use it
 
-Download this repository (**Code > Download ZIP**), unpack it, and choose one way to supply your original
-64-bit games:
+1. Download this repository (**Code > Download ZIP**) and unpack it.
+2. Do one of these:
+   - Copy your games into **`Original Games`** and double-click **`Patch Games.cmd`**.
+   - Drag the games, their folder, or a Windows 7 ISO onto **`Patch Games.cmd`**. An ISO needs
+     [7-Zip](https://www.7-zip.org).
+3. Accept the administrator prompt. The games are installed with Start menu shortcuts.
 
-- **Drop them in.** Copy the games into the **`Original Games`** folder and double-click **`Patch Games.cmd`**.
-- **Drag them on.** Drag the game `.exe` files, or a folder with the games, onto **`Patch Games.cmd`**.
-- **Use a disc image.** Drag a 64-bit Windows 7 ISO onto **`Patch Games.cmd`**. This needs
-  [7-Zip](https://www.7-zip.org).
+On Windows 7, the games are in `C:\Program Files\Microsoft Games`. Keep each game's `.dll` files and language
+folder (such as `en-US`) with its `.exe`. Solitaire, FreeCell, Spider Solitaire and Hearts also need
+`C:\Windows\System32\CardGames.dll`.
 
-It patches the games and then installs them to `C:\Program Files\Microsoft Games`, with shortcuts in the Start
-menu's **Games** folder. Windows asks for administrator rights for the installation. If you say no, you can still
-play them from the new `Microsoft Games` folder next to the script.
-
-On a Windows 7 PC, the games are in `C:\Program Files\Microsoft Games`. You don't need all of them, but an
-`.exe` does not work by itself. Each game also needs its language folder (such as `en-US`) and these files:
-
-| Game | Also needed |
-|---|---|
-| Solitaire, FreeCell, Spider Solitaire, Hearts | `CardGames.dll`, from `C:\Windows\System32` on Windows 7 |
-| Chess Titans | `Chess.dll` |
-| Mahjong Titans | `Mahjong.dll` |
-| Minesweeper | `MineSweeper.dll` |
-| Purble Place | `PurblePlace.dll`, `PurblePlace2.dll` |
-
-To patch without installing, use PowerShell and leave out `-Install`:
+To patch without installing:
 
 ```powershell
-.\Patch-Win7Games.ps1 "D:\Win7_SP1_x64.iso" -Destination "D:\Games\Microsoft Games"
+.\Patch-Win7Games.ps1 "D:\Win7.iso" -Destination "D:\Games"
 ```
-
-## What it changes
-
-- **Frame rate.** Most of the games advance in fixed steps of 1/30 second. The patch reads the refresh rate
-  of the main display at startup (limited to 30-500) and uses it for the clock and for every animation
-  constant, so things move at the same speed, only smoother. Restart a game after changing the refresh rate.
-- **Window size.** The games ignored display scaling below 200%. A window that still has its default size is
-  now scaled to your setting and kept on screen. A size you chose yourself is left alone.
-- **Windows 10 and 11.** The games no longer quit when Game Explorer, which newer Windows versions removed,
-  is missing. If it is there, the parental controls check still runs. The check of the Windows edition policy
-  that turns the games off is skipped.
-
-Every file is checked by SHA-256 before and after patching. An exe that is not the expected original is
-skipped, never guessed at. The changes are readable in [`patches`](patches), and the code behind them is in
-[`src`](src).
 
 ## Good to know
 
-- Only the 64-bit games are supported. The ones used here are version 6.1.7600.16385, from an English
-  Windows 7 Ultimate SP1 disc.
-- Internet Backgammon, Checkers and Spades are not included, because their servers are gone.
-- The patched programs are not signed, so Windows may warn about them.
-- Tested on Windows 10 at 144 Hz and 150% scaling: starting, dealing or starting a game, and window sizes.
-  Full playthroughs were not tested. Please open an issue if something runs too fast or looks wrong.
-- To undo it, delete `C:\Program Files\Microsoft Games` and the **Games** folder in the Start menu. Saved games and statistics are kept in
-  `%LOCALAPPDATA%\Microsoft Games`.
+- Games run at normal speed, only smoother. Restart them after changing your refresh rate.
+- Purble Place's game logic stays at its original 30 steps per second. Only its animations are faster.
+- The patch skips the missing Game Explorer check and the Windows edition policy that turns the games off.
+- Your originals are never changed, and files that don't match the expected version are skipped.
+- Tested on Windows 10 at 144 Hz, but not with full playthroughs. Please report any problems.
+- To uninstall, delete `C:\Program Files\Microsoft Games` and the Start menu's **Games** folder.
+
+The changes are in [`patches`](patches), and the code behind them is in [`src`](src).
 
 ## License
 
-The patcher and everything else in this repository is under the [MIT License](LICENSE). That does not cover
-the games, before or after patching: they remain Microsoft's, so please do not share the patched files.
-
-Not affiliated with or endorsed by Microsoft. Windows and the names of the games are trademarks of Microsoft.
+[MIT](LICENSE), for the patcher only. The games belong to Microsoft, so please don't share patched files.
+Not affiliated with Microsoft.
