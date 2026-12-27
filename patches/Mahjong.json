@@ -1,0 +1,238 @@
+{
+ "folder": "Mahjong",
+ "file": "Mahjong.exe",
+ "originalSize": 819200,
+ "originalSha256": "C59F21A65DCEBB5E4195087C21E71E055061763C80FD9C681C6A4C0E4B276BCF",
+ "patchedSize": 820224,
+ "patchedSha256": "6EB8E16C5CD7B5B9D3BD5A4A0C5A2FD7077CAA48668447E620A2EAE388CD93B3",
+ "changes": [
+  {
+   "offset": 238,
+   "bytes": "06"
+  },
+  {
+   "offset": 261,
+   "bytes": "000a"
+  },
+  {
+   "offset": 272,
+   "bytes": "540b0a"
+  },
+  {
+   "offset": 313,
+   "bytes": "000d"
+  },
+  {
+   "offset": 320,
+   "bytes": "03100d"
+  },
+  {
+   "offset": 456,
+   "bytes": "0000"
+  },
+  {
+   "offset": 460,
+   "bytes": "0000"
+  },
+  {
+   "offset": 696,
+   "bytes": "2e64706900"
+  },
+  {
+   "offset": 702,
+   "bytes": "00"
+  },
+  {
+   "offset": 704,
+   "bytes": "0c02000000f00c"
+  },
+  {
+   "offset": 712,
+   "bytes": "0004000000800c"
+  },
+  {
+   "offset": 720,
+   "bytes": "0000000000"
+  },
+  {
+   "offset": 728,
+   "bytes": "0000000020"
+  },
+  {
+   "offset": 734,
+   "bytes": "0060"
+  },
+  {
+   "offset": 172742,
+   "bytes": "02430800"
+  },
+  {
+   "offset": 172760,
+   "bytes": "f0420800"
+  },
+  {
+   "offset": 172974,
+   "bytes": "eb"
+  },
+  {
+   "offset": 265136,
+   "bytes": "23"
+  },
+  {
+   "offset": 269113,
+   "bytes": "8fca0600"
+  },
+  {
+   "offset": 269149,
+   "bytes": "6bca0600"
+  },
+  {
+   "offset": 269180,
+   "bytes": "4cca0600"
+  },
+  {
+   "offset": 283599,
+   "bytes": "e82c92080090"
+  },
+  {
+   "offset": 329970,
+   "bytes": "498bc3489948f73dc2dc0500488bd0909090909090909090909090909090"
+  },
+  {
+   "offset": 332308,
+   "bytes": "b0d30500"
+  },
+  {
+   "offset": 343957,
+   "bytes": "2fa60500"
+  },
+  {
+   "offset": 344115,
+   "bytes": "91a50500"
+  },
+  {
+   "offset": 344431,
+   "bytes": "55a40500"
+  },
+  {
+   "offset": 344496,
+   "bytes": "14a40500"
+  },
+  {
+   "offset": 348996,
+   "bytes": "84920500"
+  },
+  {
+   "offset": 349006,
+   "bytes": "7a920500"
+  },
+  {
+   "offset": 655700,
+   "bytes": "4883ec286a0159ff15b70df6ff33c9ff15c70af6ff6a745a488bc8ff15eb04f6ff83f81e7d036a3c583df401"
+  },
+  {
+   "offset": 655746,
+   "bytes": "7e05b8f401"
+  },
+  {
+   "offset": 655753,
+   "bytes": "890531e4"
+  },
+  {
+   "offset": 655759,
+   "bytes": "f30f2ac0f30f11052de4"
+  },
+  {
+   "offset": 655771,
+   "bytes": "b9"
+  },
+  {
+   "offset": 655774,
+   "bytes": "803f660f6ec9f30f5ec8f30f110d1ce4"
+  },
+  {
+   "offset": 655792,
+   "bytes": "4883c428e9df09ffff"
+  },
+  {
+   "offset": 819200,
+   "bytes": "4883ec28890dda9bfdff8915d89bfdff488d0d25dcfdff488d1522dcfdff4c8d05bf9bfdff4c8d0dbc9bfdffe81f"
+  },
+  {
+   "offset": 819249,
+   "bytes": "4883c4288b0da99bfdff8b15a79bfdff381d77dbfdffc390909090909090904157415641554989cd41544989d4554c89c5574c89cf56534883ec38418b108b05af82fdff39c2750b8b1df584fdff413919742101c039c20f854c01"
+  },
+  {
+   "offset": 819342,
+   "bytes": "8b05e084fdff41bfc0"
+  },
+  {
+   "offset": 819354,
+   "bytes": "01c03907740be93501"
+  },
+  {
+   "offset": 819365,
+   "bytes": "41bf60"
+  },
+  {
+   "offset": 819371,
+   "bytes": "31c9ff157d25f3ffba58"
+  },
+  {
+   "offset": 819384,
+   "bytes": "4989c64889c1ff159c1ff3ffba08"
+  },
+  {
+   "offset": 819401,
+   "bytes": "4c89f189c3ff158c1ff3ffba0a"
+  },
+  {
+   "offset": 819417,
+   "bytes": "4c89f189c6ff157c1ff3ff31c94c89f28944242cff154525f3ff4139df0f8dde"
+  },
+  {
+   "offset": 819452,
+   "bytes": "448b4d"
+  },
+  {
+   "offset": 819456,
+   "bytes": "448b378d34f641b80a"
+  },
+  {
+   "offset": 819468,
+   "bytes": "448b54242c4489c80fafc341c1e203410fafde9941f7ff4189c389d89941f7ff89c189f09941f7f889c64489d09941f7f84189c24139f37e0e0fafce89c89941f7fb4189f389c14439d17e10450fafda4489d899f7f94489d14189c34139ce7d6d4539d97d68458b45"
+  },
+  {
+   "offset": 819574,
+   "bytes": "4181f8"
+  },
+  {
+   "offset": 819580,
+   "bytes": "8074254489d84429c841b902"
+  },
+  {
+   "offset": 819595,
+   "bytes": "9941f7f94489c229c24585c0780731c085d20f48d0418955"
+  },
+  {
+   "offset": 819620,
+   "bytes": "458b04244181f8"
+  },
+  {
+   "offset": 819630,
+   "bytes": "80742389c82b0741b902"
+  },
+  {
+   "offset": 819643,
+   "bytes": "9941f7f94489c229c24585c0780731c085d20f48d04189142444895d"
+  },
+  {
+   "offset": 819672,
+   "bytes": "890f4883c4385b5e5f5d415c415d415e415fc39090909090ffffffffffffffff"
+  },
+  {
+   "offset": 819712,
+   "bytes": "ffffffffffffffff"
+  }
+ ]
+}

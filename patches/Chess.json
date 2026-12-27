@@ -1,0 +1,198 @@
+{
+ "folder": "Chess",
+ "file": "Chess.exe",
+ "originalSize": 3190272,
+ "originalSha256": "9B39147E1BA781EA8E463C22700F6CE354AC5E775E36657FD87BF41074835602",
+ "patchedSize": 3190784,
+ "patchedSha256": "44BA20B0B4F4FBA10E7A217F00E0C1593C4D960C62B9399418625A4137C31972",
+ "changes": [
+  {
+   "offset": 238,
+   "bytes": "06"
+  },
+  {
+   "offset": 261,
+   "bytes": "f0"
+  },
+  {
+   "offset": 313,
+   "bytes": "e0"
+  },
+  {
+   "offset": 320,
+   "bytes": "61e7"
+  },
+  {
+   "offset": 456,
+   "bytes": "0000"
+  },
+  {
+   "offset": 460,
+   "bytes": "0000"
+  },
+  {
+   "offset": 696,
+   "bytes": "2e64706900"
+  },
+  {
+   "offset": 704,
+   "bytes": "fc01000000d031"
+  },
+  {
+   "offset": 712,
+   "bytes": "0002000000ae30"
+  },
+  {
+   "offset": 720,
+   "bytes": "0000000000"
+  },
+  {
+   "offset": 728,
+   "bytes": "0000000020"
+  },
+  {
+   "offset": 734,
+   "bytes": "0060"
+  },
+  {
+   "offset": 279704,
+   "bytes": "eb"
+  },
+  {
+   "offset": 280763,
+   "bytes": "e0"
+  },
+  {
+   "offset": 285125,
+   "bytes": "e8366c2d006690"
+  },
+  {
+   "offset": 328741,
+   "bytes": "01"
+  },
+  {
+   "offset": 328744,
+   "bytes": "00"
+  },
+  {
+   "offset": 331858,
+   "bytes": "01"
+  },
+  {
+   "offset": 331861,
+   "bytes": "00"
+  },
+  {
+   "offset": 331959,
+   "bytes": "01"
+  },
+  {
+   "offset": 331962,
+   "bytes": "00"
+  },
+  {
+   "offset": 3190272,
+   "bytes": "4883ec28488d0d2dcde7ff488d152acde7ff4c8d0527cde7ff4c8d0d24cde7ffe81b"
+  },
+  {
+   "offset": 3190309,
+   "bytes": "4883c4284c8d0d14cde7ffc39090909090909090909090909090904157415641554989cd41544989d4554c89c5574c89cf56534883ec38418b"
+  },
+  {
+   "offset": 3190367,
+   "bytes": "3d2003"
+  },
+  {
+   "offset": 3190372,
+   "bytes": "7515418139f001"
+  },
+  {
+   "offset": 3190381,
+   "bytes": "0f855501"
+  },
+  {
+   "offset": 3190387,
+   "bytes": "41bf60"
+  },
+  {
+   "offset": 3190393,
+   "bytes": "eb1e3d4006"
+  },
+  {
+   "offset": 3190400,
+   "bytes": "0f854201"
+  },
+  {
+   "offset": 3190406,
+   "bytes": "418139e003"
+  },
+  {
+   "offset": 3190413,
+   "bytes": "41bfc0"
+  },
+  {
+   "offset": 3190419,
+   "bytes": "0f852f01"
+  },
+  {
+   "offset": 3190425,
+   "bytes": "31c9ff15bf47ceffba58"
+  },
+  {
+   "offset": 3190438,
+   "bytes": "4989c64889c1ff15b640ceffba08"
+  },
+  {
+   "offset": 3190455,
+   "bytes": "4c89f189c3ff15a640ceffba0a"
+  },
+  {
+   "offset": 3190471,
+   "bytes": "4c89f189c6ff159640ceff31c94c89f28944242cff158f47ceff4139df0f8dde"
+  },
+  {
+   "offset": 3190506,
+   "bytes": "448b4d"
+  },
+  {
+   "offset": 3190510,
+   "bytes": "448b378d34f641b80a"
+  },
+  {
+   "offset": 3190522,
+   "bytes": "448b54242c4489c80fafc341c1e203410fafde9941f7ff4189c389d89941f7ff89c189f09941f7f889c64489d09941f7f84189c24139f37e0e0fafce89c89941f7fb4189f389c14439d17e10450fafda4489d899f7f94489d14189c34139ce7d6d4539d97d68458b45"
+  },
+  {
+   "offset": 3190628,
+   "bytes": "4181f8"
+  },
+  {
+   "offset": 3190634,
+   "bytes": "8074254489d84429c841b902"
+  },
+  {
+   "offset": 3190649,
+   "bytes": "9941f7f94489c229c24585c0780731c085d20f48d0418955"
+  },
+  {
+   "offset": 3190674,
+   "bytes": "458b04244181f8"
+  },
+  {
+   "offset": 3190684,
+   "bytes": "80742389c82b0741b902"
+  },
+  {
+   "offset": 3190697,
+   "bytes": "9941f7f94489c229c24585c0780731c085d20f48d04189142444895d"
+  },
+  {
+   "offset": 3190726,
+   "bytes": "890f4883c4385b5e5f5d415c415d415e415fc390909090909090ffffffffffffffff"
+  },
+  {
+   "offset": 3190768,
+   "bytes": "ffffffffffffffff"
+  }
+ ]
+}

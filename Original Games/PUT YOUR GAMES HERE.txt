@@ -1,0 +1,8 @@
+Put your original 64-bit Windows 7 games in this folder, then double-click "Patch Games.cmd".
+
+The easiest way is to copy these two from a Windows 7 PC:
+  C:\Program Files\Microsoft Games        (the whole folder)
+  C:\Windows\System32\CardGames.dll       (needed by Solitaire, FreeCell, Spider Solitaire and Hearts)
+
+You don't need all the games. Each one needs its .exe, its .dll files and its language folder, such as en-US.
+Subfolders are fine.

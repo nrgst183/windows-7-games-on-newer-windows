@@ -1,0 +1,12 @@
+# Never commit the games: they belong to Microsoft.
+/Microsoft Games/
+/Microsoft Games XP/
+/Original Games/*
+!/Original Games/PUT YOUR GAMES HERE.txt
+*.exe
+*.dll
+*.mui
+*.iso
+*.wim
+*.esd
+*.log

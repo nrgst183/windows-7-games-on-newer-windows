@@ -1,0 +1,238 @@
+{
+ "folder": "Minesweeper",
+ "file": "MineSweeper.exe",
+ "originalSize": 868352,
+ "originalSha256": "F46BEABB222D534A11FC3F88B295F9E20962FC8A75CBC19CA25EBFB9B89013AC",
+ "patchedSize": 869376,
+ "patchedSha256": "886610AFA206DDB7F298073EFD6933D58BED7FD19F64F1BE09090DD400550D18",
+ "changes": [
+  {
+   "offset": 246,
+   "bytes": "06"
+  },
+  {
+   "offset": 269,
+   "bytes": "d6"
+  },
+  {
+   "offset": 280,
+   "bytes": "0ce109"
+  },
+  {
+   "offset": 321,
+   "bytes": "c0"
+  },
+  {
+   "offset": 328,
+   "bytes": "c6260e"
+  },
+  {
+   "offset": 464,
+   "bytes": "0000"
+  },
+  {
+   "offset": 468,
+   "bytes": "0000"
+  },
+  {
+   "offset": 704,
+   "bytes": "2e64706900"
+  },
+  {
+   "offset": 710,
+   "bytes": "00"
+  },
+  {
+   "offset": 712,
+   "bytes": "0c02000000b00d"
+  },
+  {
+   "offset": 720,
+   "bytes": "0004000000400d"
+  },
+  {
+   "offset": 728,
+   "bytes": "0000000000"
+  },
+  {
+   "offset": 736,
+   "bytes": "0000000020"
+  },
+  {
+   "offset": 742,
+   "bytes": "0060"
+  },
+  {
+   "offset": 174963,
+   "bytes": "550a0800"
+  },
+  {
+   "offset": 175200,
+   "bytes": "68090800"
+  },
+  {
+   "offset": 183277,
+   "bytes": "eb"
+  },
+  {
+   "offset": 271163,
+   "bytes": "23"
+  },
+  {
+   "offset": 275141,
+   "bytes": "03830600"
+  },
+  {
+   "offset": 275177,
+   "bytes": "df820600"
+  },
+  {
+   "offset": 275208,
+   "bytes": "c0820600"
+  },
+  {
+   "offset": 277995,
+   "bytes": "e81068090090"
+  },
+  {
+   "offset": 328189,
+   "bytes": "c7b30500"
+  },
+  {
+   "offset": 328359,
+   "bytes": "1db30500"
+  },
+  {
+   "offset": 328607,
+   "bytes": "25b20500"
+  },
+  {
+   "offset": 328660,
+   "bytes": "f0b10500"
+  },
+  {
+   "offset": 328876,
+   "bytes": "18b10500"
+  },
+  {
+   "offset": 334244,
+   "bytes": "249c0500"
+  },
+  {
+   "offset": 334254,
+   "bytes": "1a9c0500"
+  },
+  {
+   "offset": 342834,
+   "bytes": "498bc3489948f73d827a0500488bd0909090909090909090909090909090"
+  },
+  {
+   "offset": 644876,
+   "bytes": "4883ec286a0159ff152f38f6ff33c9ff155f35f6ff6a745a488bc8ff156b2ff6ff83f81e7d036a3c583df401"
+  },
+  {
+   "offset": 644922,
+   "bytes": "7e05b8f401"
+  },
+  {
+   "offset": 644929,
+   "bytes": "890579de"
+  },
+  {
+   "offset": 644935,
+   "bytes": "f30f2ac0f30f110575de"
+  },
+  {
+   "offset": 644947,
+   "bytes": "b9"
+  },
+  {
+   "offset": 644950,
+   "bytes": "803f660f6ec9f30f5ec8f30f110d64de"
+  },
+  {
+   "offset": 644968,
+   "bytes": "4883c428e9cb13ffff"
+  },
+  {
+   "offset": 868352,
+   "bytes": "4883ec28890d9abcfcff891598bcfcff488d0dcdfcfcff488d15d2fcfcff4c8d057fbcfcff4c8d0d7cbcfcffe81f"
+  },
+  {
+   "offset": 868401,
+   "bytes": "4883c4288b0d69bcfcff8b1567bcfcff381d71fcfcffc390909090909090904157415641554989cd41544989d4554c89c5574c89cf56534883ec38418b108b056fa3fcff39c2750b8b1db5a5fcff413919742101c039c20f854c01"
+  },
+  {
+   "offset": 868494,
+   "bytes": "8b05a0a5fcff41bfc0"
+  },
+  {
+   "offset": 868506,
+   "bytes": "01c03907740be93501"
+  },
+  {
+   "offset": 868517,
+   "bytes": "41bf60"
+  },
+  {
+   "offset": 868523,
+   "bytes": "31c9ff15cd65f2ffba58"
+  },
+  {
+   "offset": 868536,
+   "bytes": "4989c64889c1ff15d45ff2ffba08"
+  },
+  {
+   "offset": 868553,
+   "bytes": "4c89f189c3ff15c45ff2ffba0a"
+  },
+  {
+   "offset": 868569,
+   "bytes": "4c89f189c6ff15b45ff2ff31c94c89f28944242cff159565f2ff4139df0f8dde"
+  },
+  {
+   "offset": 868604,
+   "bytes": "448b4d"
+  },
+  {
+   "offset": 868608,
+   "bytes": "448b378d34f641b80a"
+  },
+  {
+   "offset": 868620,
+   "bytes": "448b54242c4489c80fafc341c1e203410fafde9941f7ff4189c389d89941f7ff89c189f09941f7f889c64489d09941f7f84189c24139f37e0e0fafce89c89941f7fb4189f389c14439d17e10450fafda4489d899f7f94489d14189c34139ce7d6d4539d97d68458b45"
+  },
+  {
+   "offset": 868726,
+   "bytes": "4181f8"
+  },
+  {
+   "offset": 868732,
+   "bytes": "8074254489d84429c841b902"
+  },
+  {
+   "offset": 868747,
+   "bytes": "9941f7f94489c229c24585c0780731c085d20f48d0418955"
+  },
+  {
+   "offset": 868772,
+   "bytes": "458b04244181f8"
+  },
+  {
+   "offset": 868782,
+   "bytes": "80742389c82b0741b902"
+  },
+  {
+   "offset": 868795,
+   "bytes": "9941f7f94489c229c24585c0780731c085d20f48d04189142444895d"
+  },
+  {
+   "offset": 868824,
+   "bytes": "890f4883c4385b5e5f5d415c415d415e415fc39090909090ffffffffffffffff"
+  },
+  {
+   "offset": 868864,
+   "bytes": "ffffffffffffffff"
+  }
+ ]
+}
